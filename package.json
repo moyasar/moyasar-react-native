@@ -81,7 +81,7 @@
     "react-native": "0.79.2",
     "react-native-builder-bob": "^0.40.12",
     "react-native-svg": "^15.11.2",
-    "react-native-webview": "^13.13.4",
+    "react-native-webview": "^14.0.0",
     "react-test-renderer": "19.0.0",
     "turbo": "^1.10.7",
     "typescript": "^5.8.3"
@@ -90,7 +90,7 @@
     "react": "*",
     "react-native": "*",
     "react-native-svg": "^15.11.2",
-    "react-native-webview": "^13.13.4"
+    "react-native-webview": "^13.13.4 || ^14.0.0"
   },
   "workspaces": [
     "example"
